@@ -14,18 +14,12 @@
 
 ---
 
-## 👥 Project Team & Mentorship
+## 👥 Project Team
 
-### Student Project Team
 * **Parthiban M** — Roll No: `23R226`
 * **Srikumaran T** — Roll No: `23R244`
 * **Subasridar K N** (*Suba Sridhar*) — Roll No: `23R245`
 * **Udhayamathi S** — Roll No: `23R252`
-
-### Faculty Mentors & Department Leadership
-* **Project Mentor / Faculty Guide**: **Ms. Vishwapriya V**, Assistant Professor (Sr. Gr.), Department of Robotics and Automation Engineering
-* **Head of the Department**: **Dr. B. Vinod**, Professor and Head In-charge, Department of Robotics and Automation Engineering
-* **Program Coordinator**: **Dr. G. Subashini**, Professor and Program Coordinator, Department of Robotics and Automation Engineering
 
 ---
 
@@ -43,13 +37,15 @@ Parallel robotic manipulators offer substantial advantages over serial architect
 
 ## 🎥 Physical Robot Demonstration (Teach Pendant in Action)
 
+<p align="center">
+  <img src="media/fivebar_robot_hardware.jpg" alt="5-Bar Planar Parallel Robot Hardware Prototype" width="550" />
+</p>
+
 The physical robot was calibrated and operated using the integrated **Teach Pendant** interface, validating smooth forward and backward trajectory playback, jog movements, and pneumatic Z-actuation.
 
 * 📹 **Demo Video**: [`media/fivebar_teach_pendant_demo.mp4`](media/fivebar_teach_pendant_demo.mp4)
 
-https://github.com/user-attachments/assets/demo-video-placeholder (or download [`media/fivebar_teach_pendant_demo.mp4`](media/fivebar_teach_pendant_demo.mp4))
-
-> *The video highlights point-to-point teaching, Cartesian jog controls, and real-time motion playback on the physical 5-bar prototype.*
+> *The demonstration highlights point-to-point teaching, Cartesian jog controls, and real-time motion playback on the physical 5-bar prototype.*
 
 ---
 
@@ -117,6 +113,7 @@ fivebar_twin/
 │  └─ 5BAR_urdf/Final.SLDASM/ # ROS/URDF package with complete STL meshes
 │
 ├─ media/                     # Demonstrations & media assets
+│  ├─ fivebar_robot_hardware.jpg    # Photo of physical 5-bar parallel robot
 │  └─ fivebar_teach_pendant_demo.mp4 # Video of physical robot in Teach Pendant mode
 │
 ├─ Python_Sample-main/        # RobStride Dynamics CAN motor SDK
@@ -212,4 +209,4 @@ It covers:
 
 ## 📜 Acknowledgements
 
-We express our sincere gratitude to **PSG College of Technology**, the Department of Robotics and Automation Engineering, our faculty guide **Ms. Vishwapriya V**, Head of Department **Dr. B. Vinod**, and Program Coordinator **Dr. G. Subashini** for their continuous support, guidance, and laboratory facilities throughout the development of Phase 1 of this project.
+We express our sincere gratitude to **PSG College of Technology** and the Department of Robotics and Automation Engineering for providing the laboratory facilities, resources, and support throughout the development of Phase 1 of this project.
