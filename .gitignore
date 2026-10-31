@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+.dist/
+*.egg-info/
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Editor / OS junk
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.swp
+*.bak
+scratch_*
+
+# SolidWorks export log
+*.log

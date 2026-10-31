@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="Final_ass.SLDASM">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.22729 -0.2764 -0.16056"
+        rpy="0 0 0" />
+      <mass
+        value="1.5127" />
+      <inertia
+        ixx="0.028764"
+        ixy="1.7758E-06"
+        ixz="-1.0874E-07"
+        iyy="0.026278"
+        iyz="-0.00044354"
+        izz="0.054796" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.62745 0.62745 0.62745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="proximal_1">
+    <inertial>
+      <origin
+        xyz="0.0471204860931786 0.0282381391101802 -0.0169173646167968"
+        rpy="0 0 0" />
+      <mass
+        value="0.106630778403083" />
+      <inertia
+        ixx="3.93539650869766E-05"
+        ixy="-1.7473406810434E-05"
+        ixz="1.45362661593826E-07"
+        iyy="5.80437680434494E-05"
+        iyz="8.55877490717466E-08"
+        izz="8.02992839457806E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/proximal_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.627450980392157 0.627450980392157 0.627450980392157 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/proximal_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint1"
+    type="revolute">
+    <origin
+      xyz="-0.227311214172731 -0.136215314525778 -0.0270000000000032"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="proximal_1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="distal_1">
+    <inertial>
+      <origin
+        xyz="0.0770538756141435 -0.0875669178387894 -0.0130889842779336"
+        rpy="0 0 0" />
+      <mass
+        value="0.0694135876875881" />
+      <inertia
+        ixx="5.96056974038007E-05"
+        ixy="4.02038569868506E-05"
+        ixz="2.11149960513506E-07"
+        iyy="4.92936223797903E-05"
+        iyz="-2.3995849699808E-07"
+        izz="0.000100996394164103" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/distal_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.627450980392157 0.627450980392157 0.627450980392157 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/distal_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_1"
+    type="revolute">
+    <origin
+      xyz="0.227311214172732 0.136215314525778 0.027000000000001"
+      rpy="0 0 0" />
+    <parent
+      link="proximal_1" />
+    <child
+      link="distal_1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="Endeffector">
+    <inertial>
+      <origin
+        xyz="-0.00171967259908534 -8.4834207177531E-05 -0.0276503399867176"
+        rpy="0 0 0" />
+      <mass
+        value="0.0542522613433567" />
+      <inertia
+        ixx="1.48537365533349E-05"
+        ixy="-3.54729360230752E-08"
+        ixz="2.01989917405014E-07"
+        iyy="1.39410448158357E-05"
+        iyz="-5.42683460530607E-08"
+        izz="2.25778469268863E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/Endeffector.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.627450980392157 0.627450980392157 0.627450980392157 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/Endeffector.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint5"
+    type="revolute">
+    <origin
+      xyz="0.44531 -0.11153 0.007"
+      rpy="0 0 0" />
+    <parent
+      link="proximal_1" />
+    <child
+      link="Endeffector" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="proximal_2">
+    <inertial>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <mass
+        value="0" />
+      <inertia
+        ixx="0"
+        ixy="0"
+        ixz="0"
+        iyy="0"
+        iyz="0"
+        izz="0" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/proximal_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/proximal_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_2"
+    type="revolute">
+    <origin
+      xyz="-0.227311214172815 -0.436215314526047 -0.077000000000008"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="proximal_2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="distal_2">
+    <inertial>
+      <origin
+        xyz="0.0959865796240555 0.133590591080251 -0.0124719946703666"
+        rpy="0 0 0" />
+      <mass
+        value="0.0895186421584863" />
+      <inertia
+        ixx="7.10000814389065E-05"
+        ixy="-3.84930110989846E-05"
+        ixz="1.38658741365386E-07"
+        iyy="4.50846498563238E-05"
+        iyz="1.92980138794226E-07"
+        izz="0.000106009512435163" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/distal_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.627450980392157 0.627450980392157 0.627450980392157 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Final_ass.SLDASM/meshes/distal_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_2"
+    type="revolute">
+    <origin
+      xyz="0.25281365299156 -0.079437125206437 0.0269999999999979"
+      rpy="0 0 0" />
+    <parent
+      link="proximal_2" />
+    <child
+      link="distal_2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+</robot>

@@ -1,0 +1,9 @@
+# GUI (Tkinter) ships with standard Python on Windows.
+# Workspace heatmap generation:
+matplotlib>=3.5
+# CAN bus hardware communication (RobStride RS01 motors):
+python-can>=4.0
+# USB Serial communication for Teensy 4.1 (pneumatics / Z-axis):
+pyserial>=3.5
+# Unit tests:
+pytest>=7.0
