@@ -16,10 +16,10 @@
 
 ## 👥 Project Team
 
-* **Parthiban M** — Roll No: `23R226`
-* **Srikumaran T** — Roll No: `23R244`
-* **Subasridar K N** (*Suba Sridhar*) — Roll No: `23R245`
-* **Udhayamathi S** — Roll No: `23R252`
+* **Parthiban M** 
+* **Srikumaran T** 
+* **Subasridar K N** (*Suba Sridhar*) 
+* **Udhayamathi S** 
 
 ---
 
