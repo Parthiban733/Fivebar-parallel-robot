@@ -18,7 +18,7 @@
 
 * **Parthiban M** 
 * **Srikumaran T** 
-* **Subasridar K N** (*Suba Sridhar*) 
+* **Subasridar K N**
 * **Udhayamathi S** 
 
 ---
